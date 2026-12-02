@@ -1,0 +1,244 @@
+{
+  "run_timestamp_utc": "2026-12-02T22:58:25Z",
+  "settings": {
+    "ticker": "AAPL",
+    "initial_investment": 10000.0,
+    "horizon_trading_days": 252,
+    "periods_per_year": 252,
+    "n_simulations": 10000,
+    "history_years": 5,
+    "random_seed": 42,
+    "dt": 0.003968253968253968,
+    "T_years": 1.0
+  },
+  "data": {
+    "source": "Yahoo Finance, Apple Inc. (AAPL) Historical Data page (CSV downloaded manually)",
+    "source_type": "yahoo_manual_csv",
+    "source_url": "https://finance.yahoo.com/quote/AAPL/history",
+    "collection_method": "Manually downloaded historical CSV from Yahoo Finance (not retrieved with yfinance or any API)",
+    "company": "Apple Inc.",
+    "ticker": "AAPL",
+    "exchange": "NASDAQ",
+    "frequency": "Daily",
+    "period_start": "2021-12-02",
+    "period_end": "2026-12-02",
+    "observations": 1255,
+    "price_column_used": "Close",
+    "price_field": "Raw closing price (not dividend-adjusted)",
+    "dividend_adjusted": false,
+    "columns_in_file": [
+      "Date",
+      "High",
+      "Low",
+      "Close"
+    ],
+    "retrieved_utc": "2026-12-02T21:18:00Z",
+    "notes": "Raw closes; no stock split occurs in the window, so returns are price returns with dividends excluded. The file as supplied contains Date, High, Low and Close only; High and Low are kept for reference and used only to verify the closes. 'retrieved_utc' is when the downloaded file was provided to the project (2 December 2026); the exact download time was not recorded.",
+    "verification_note": "Before use, every close was checked to lie within that day's high-low range, the dates were checked against the NYSE trading calendar, and closes were cross-checked against independently published values (for example $182.01 on 3 January 2022, $198.85 on 9 April 2025, $350.69 on 9 November 2026 and $356.27 on 13 November 2026); all matched.",
+    "verification_checks": {
+      "rows": 1255,
+      "first_date": "2021-12-02",
+      "last_date": "2026-12-02",
+      "close_within_high_low": "1255/1255",
+      "duplicates": 0,
+      "missing": 0,
+      "weekend_rows": 0,
+      "nyse_holidays_absent": true,
+      "max_abs_daily_log_return": 0.1426,
+      "published_close_crosschecks_matched": [
+        "2021-12-02 163.76",
+        "2022-01-03 182.01",
+        "2022-06-16 130.06",
+        "2023-01-03 125.07",
+        "2023-12-14 198.11",
+        "2024-06-11 207.15",
+        "2024-12-26 259.02",
+        "2025-04-08 172.42",
+        "2025-04-09 198.85",
+        "2026-08-31 316.85",
+        "2026-10-14 342.96",
+        "2026-11-03 331.90",
+        "2026-11-04 349.51",
+        "2026-11-06 342.37",
+        "2026-11-09 350.69",
+        "2026-11-12 354.88",
+        "2026-11-13 356.27"
+      ]
+    },
+    "loaded_from": "saved snapshot data/aapl_history.csv",
+    "cleaning": {
+      "rows_raw": 1255,
+      "dropped_bad_dates": 0,
+      "dropped_missing_prices": 0,
+      "dropped_non_positive": 0,
+      "dropped_duplicate_dates": 0,
+      "rows_clean": 1255,
+      "dropped_outside_window": 0,
+      "rows_used": 1255
+    },
+    "first_date": "2021-12-02",
+    "last_date": "2026-12-02",
+    "n_prices": 1255,
+    "span_years": 5.0
+  },
+  "historical": {
+    "mean_log_daily": 0.0006100493905003415,
+    "vol_daily": 0.017628736053830783,
+    "mean_log_annual": 0.15373244640608605,
+    "vol_annual": 0.2798475091610065,
+    "mu_annual": 0.19288976059789587,
+    "cagr": 0.16617882969727238,
+    "n_returns": 1254.0,
+    "years_of_data": 4.976190476190476,
+    "se_mean_log_annual": 0.12545065924435078,
+    "max_drawdown": 0.3343371168249556,
+    "max_drawdown_peak_date": "2024-12-26",
+    "max_drawdown_trough_date": "2025-04-08",
+    "skewness": 0.19124630294876993,
+    "excess_kurtosis": 5.729883882158883,
+    "n_3sigma_days": 15,
+    "expected_3sigma_days_normal": 3.3855442633282995,
+    "worst_day": "2025-04-03",
+    "worst_day_return": -0.09701335791648369,
+    "best_day": "2025-04-09",
+    "best_day_return": 0.1426174108719208,
+    "start_price": 163.76,
+    "end_price": 351.92
+  },
+  "model": {
+    "S0": 351.92,
+    "mu": 0.19288976059789587,
+    "sigma": 0.2798475091610065
+  },
+  "simulation": {
+    "expected_terminal_price": 427.88751038660587,
+    "median_terminal_price": 410.8891347502548,
+    "expected_investment_value": 12158.658512917875,
+    "expected_return": 0.2158658512917874,
+    "prob_loss": 0.2881,
+    "prob_loss_gt_10pct": 0.1749,
+    "prob_loss_gt_20pct": 0.0873,
+    "var_95": 2628.488218219239,
+    "var_99": 3778.128366719082,
+    "cvar_95": 3350.4099261926935,
+    "cvar_99": 4369.727869719252,
+    "max_drawdown_worst": 0.761704951938735,
+    "max_drawdown_median": 0.2183232554207974,
+    "max_drawdown_p95": 0.3923739886755114,
+    "max_drawdown_mean": 0.23347607676249213
+  },
+  "closed_form": {
+    "expected_terminal_price": 426.7906609545311,
+    "median_terminal_price": 410.40165374706413,
+    "expected_investment_value": 12127.490934147849,
+    "expected_return": 0.21274909341478487,
+    "prob_loss": 0.2913848256164205,
+    "prob_loss_gt_10pct": 0.17726554862441335,
+    "prob_loss_gt_20pct": 0.0890353522673113,
+    "var_95": 2640.3722871862524,
+    "var_99": 3918.2354165714605,
+    "cvar_95": 3418.803807699272,
+    "cvar_99": 4448.385147816596
+  },
+  "mc_standard_errors": {
+    "expected_terminal_price": 1.2272669931665154,
+    "expected_investment_value": 34.87346536617741,
+    "expected_return": 0.003487346536617741,
+    "prob_loss": 0.004528778974513992,
+    "prob_loss_gt_10pct": 0.0037988154732758474,
+    "prob_loss_gt_20pct": 0.002822741752268528
+  },
+  "terminal_percentiles": {
+    "p1": {
+      "price": 218.96010651842212,
+      "value": 6221.87163328092,
+      "return": -0.37781283667190807
+    },
+    "p5": {
+      "price": 259.41824262442844,
+      "value": 7371.511781780759,
+      "return": -0.26284882182192415
+    },
+    "p25": {
+      "price": 340.9032893800379,
+      "value": 9686.954119687369,
+      "return": -0.031304588031262987
+    },
+    "p50": {
+      "price": 410.8891347502548,
+      "value": 11675.640337299807,
+      "return": 0.16756403372998063
+    },
+    "p75": {
+      "price": 497.29818717399866,
+      "value": 14131.000999488482,
+      "return": 0.4131000999488482
+    },
+    "p95": {
+      "price": 654.1126328368789,
+      "value": 18586.969562311857,
+      "return": 0.8586969562311859
+    },
+    "p99": {
+      "price": 798.1192981514122,
+      "value": 22678.99801521403,
+      "return": 1.2678998015214031
+    }
+  },
+  "sensitivity": {
+    "μ̂ − 1 s.e.": {
+      "Drift μ": 0.06743910135354508,
+      "Expected return": 0.06976511036692612,
+      "P(loss)": 0.4597508510762824,
+      "P(loss > 20%)": 0.18447632632280508,
+      "95% VaR": 3508.0776434232,
+      "99% VaR": 4635.279798480221,
+      "95% CVaR": 4194.731532489346
+    },
+    "μ = 0 (no expected gain)": {
+      "Drift μ": 0.0,
+      "Expected return": 0.0,
+      "P(loss)": 0.5556398837594716,
+      "P(loss > 20%)": 0.2554452400704712,
+      "95% VaR": 3931.450658032687,
+      "99% VaR": 4985.1419255207375,
+      "95% CVaR": 4573.324170649513
+    },
+    "μ̂ (historical, base case)": {
+      "Drift μ": 0.19288976059789587,
+      "Expected return": 0.21274909341478487,
+      "P(loss)": 0.2913848256164205,
+      "P(loss > 20%)": 0.0890353522673113,
+      "95% VaR": 2640.3722871862524,
+      "99% VaR": 3918.2354165714605,
+      "95% CVaR": 3418.803807699272
+    },
+    "μ̂ + 1 s.e.": {
+      "Drift μ": 0.31834041984224665,
+      "Expected return": 0.37484420582188926,
+      "P(loss)": 0.1592304137450391,
+      "P(loss > 20%)": 0.03632674235891831,
+      "95% VaR": 1656.6900994519995,
+      "99% VaR": 3105.351433283069,
+      "95% CVaR": 2539.166179143787
+    }
+  },
+  "validation_tests": {
+    "1. Zero volatility reproduces S0·exp(μt)": "PASS",
+    "2. Same seed gives identical paths": "PASS",
+    "3. Simulated log-return mean and std. dev. match theory": "PASS",
+    "4. Simulated E[S_T] matches S0·exp(μT)": "PASS",
+    "5. Parameter estimation recovers true μ and σ": "PASS",
+    "6. VaR/CVaR correct on known distribution": "PASS",
+    "7. Simulated VaR/CVaR match closed form (within 1% of V0)": "PASS",
+    "8. Maximum drawdown correct on known series": "PASS",
+    "9. Chart-endpoint parser and data verification behave correctly": "PASS"
+  },
+  "validation_passed": true,
+  "environment": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  }
+}
